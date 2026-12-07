@@ -16,6 +16,7 @@ Guides, practice problems, and tools for competitive programming. Feel free to s
 - [Codeforces catalog](https://codeforces.com/catalog)
 - [Codeforces EDU](https://codeforces.com/edu/courses)
 - [VisuAlgo](https://visualgo.net/en)
+- [SortingAlgo](https://sortingalgo.com/)
 - [OI Wiki](https://oi-wiki.org/)
 - [CP Book](https://cpbook.net/)
 
